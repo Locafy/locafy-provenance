@@ -3,11 +3,11 @@
   "archive_queue": 0,
   "archived": 0,
   "changes": 0,
-  "day": "2026-11-30",
+  "day": "2026-12-01",
   "files": 155,
   "pending_proofs": [
-    "manifests/2026-11-30.json.ots",
-    "ledger/2026-11-30.jsonl.ots"
+    "manifests/2026-12-01.json.ots",
+    "ledger/2026-12-01.jsonl.ots"
   ],
   "spot_check_mismatches": []
 }
